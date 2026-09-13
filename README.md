@@ -1,5 +1,7 @@
 # inkvoke
 
+*Sep 13 2026: archiving in favor of having agents directly work with the openai api for images*
+
 **inkvoke** — single-binary, agent-friendly image generation and editing CLI. Powered by OpenAI **gpt-image-2**.
 
 General-purpose command-line tool for OpenAI's image models (`gpt-image-2` by default): generate images from prompts, edit existing images, and run batches from a JSON manifest.
